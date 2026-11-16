@@ -29,7 +29,7 @@
     "gate": "npm run test:coverage && npm run lint && npm run lint:md"
   },
   "overrides": {
-    "axios": "^1.21.0",
+    "axios": "^1.21.1",
     "katex": "^0.19.1",
     "re2js": "^2.9.1",
     "minimatch": "^11.0.5",
