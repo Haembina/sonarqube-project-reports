@@ -41,7 +41,7 @@ dependencies {
     testImplementation('org.assertj:assertj-core:3.27.7')
     testImplementation('com.networknt:json-schema-validator:3.0.9')
     testRuntimeOnly('org.junit.platform:junit-platform-launcher')
-    errorprone('com.google.errorprone:error_prone_core:2.52.0')
+    errorprone('com.google.errorprone:error_prone_core:2.53.0')
     codenarc('org.codenarc:CodeNarc:4.0.0')
     codenarc(platform('org.apache.groovy:groovy-bom:6.0.0'))
 }
