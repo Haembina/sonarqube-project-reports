@@ -2,6 +2,12 @@
 
 Written by `@haembina/release`, never by hand (rule D9).
 
+## 0.4.4 (2026-12-04)
+
+### Bug Fixes
+
+* update the libraries it is built on
+
 ## 0.4.3 (2026-12-04)
 
 ### Bug Fixes
