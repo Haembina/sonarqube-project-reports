@@ -43,7 +43,7 @@ dependencies {
     testRuntimeOnly('org.junit.platform:junit-platform-launcher')
     errorprone('com.google.errorprone:error_prone_core:2.53.0')
     codenarc('org.codenarc:CodeNarc:4.0.0')
-    codenarc(platform('org.apache.groovy:groovy-bom:6.0.0'))
+    codenarc(platform('org.apache.groovy:groovy-bom:6.0.1'))
 }
 
 tasks.withType(JavaCompile).configureEach {
