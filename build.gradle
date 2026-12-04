@@ -95,7 +95,7 @@ if (gradle.startParameter.taskNames.any { task -> task.tokenize(':').last() == '
 
 test {
     useJUnitPlatform()
-    jvmArgs("-javaagent:${configurations.mockitoAgent.asPath}")
+    jvmArgs("-javaagent:${configurations.mockitoAgent.asPath}", '-Xshare:off')
     testLogging {
         events 'failed'
     }
