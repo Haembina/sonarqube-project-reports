@@ -11,7 +11,7 @@ group = 'com.haembina.projectreports'
 version = new groovy.json.JsonSlurper().parse(file('package.json')).version
 
 def pluginApiVersion = '14.2.0.5584'
-def mockitoVersion = '5.24.0'
+def mockitoVersion = '5.25.0'
 
 repositories {
     mavenCentral()
