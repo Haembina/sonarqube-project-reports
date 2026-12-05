@@ -6,14 +6,14 @@
   "description": "One downloadable report per SonarQube Community Build project, branch or pull request: the quality gate, measures, issues, hotspots, coverage and duplications.",
   "devDependencies": {
     "@eslint/js": "^10.0.1",
-    "@eslint/json": "^2.1.1",
-    "@playwright/test": "^1.65.1",
-    "eslint": "^10.15.0",
-    "eslint-plugin-sonarjs": "^4.2.2",
-    "eslint-plugin-yml": "^3.10.0",
-    "globals": "^17.14.0",
+    "@eslint/json": "^2.1.2",
+    "@playwright/test": "^1.65.2",
+    "eslint": "^10.16.0",
+    "eslint-plugin-sonarjs": "^4.2.3",
+    "eslint-plugin-yml": "^3.10.1",
+    "globals": "^17.15.0",
     "markdownlint-cli2": "^0.24.2",
-    "stylelint": "^18.1.0",
+    "stylelint": "^18.2.0",
     "stylelint-config-standard": "^41.1.0"
   },
   "scripts": {
