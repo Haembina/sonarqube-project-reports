@@ -44,6 +44,7 @@ dependencies {
     errorprone('com.google.errorprone:error_prone_core:2.53.0')
     codenarc('org.codenarc:CodeNarc:4.0.0')
     codenarc(platform('org.apache.groovy:groovy-bom:6.0.1'))
+    codenarc('org.apache.groovy:groovy-json')
 }
 
 tasks.withType(JavaCompile).configureEach {
@@ -128,7 +129,7 @@ tasks.named('check') { dependsOn('jacocoTestCoverageVerification') }
 tasks.register('codenarcBuildScripts', CodeNarc) {
     source = files('build.gradle', 'settings.gradle')
     configFile = file('config/codenarc/build-scripts.config.groovy')
-    compilationClasspath = files()
+    compilationClasspath = configurations.codenarc
     maxPriority1Violations = 0
     maxPriority2Violations = 0
     maxPriority3Violations = Integer.MAX_VALUE
