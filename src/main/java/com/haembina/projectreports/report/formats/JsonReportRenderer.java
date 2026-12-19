@@ -1,4 +1,7 @@
-package com.haembina.projectreports.report;
+package com.haembina.projectreports.report.formats;
+
+import com.haembina.projectreports.report.Report;
+import com.haembina.projectreports.report.ReportRenderer;
 
 import com.google.gson.ExclusionStrategy;
 import com.google.gson.FieldAttributes;
@@ -7,7 +10,7 @@ import com.google.gson.GsonBuilder;
 import java.nio.charset.StandardCharsets;
 import java.util.Set;
 
-final class JsonReportRenderer implements ReportRenderer {
+public final class JsonReportRenderer implements ReportRenderer {
 
     private static final Set<String> RENDERING_HINTS = Set.of("provider", "linePattern");
     private final Gson gson = new GsonBuilder().setPrettyPrinting().serializeNulls()

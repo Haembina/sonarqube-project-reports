@@ -1,4 +1,7 @@
-package com.haembina.projectreports.report;
+package com.haembina.projectreports.report.formats;
+
+import com.haembina.projectreports.report.Report;
+import com.haembina.projectreports.report.ReportRenderer;
 
 import com.haembina.projectreports.l10n.Language;
 import com.haembina.projectreports.report.document.ReportAssets;
@@ -22,9 +25,9 @@ import java.util.zip.CRC32;
 import java.util.zip.ZipEntry;
 import java.util.zip.ZipOutputStream;
 
-final class EpubReportRenderer implements ReportRenderer {
+public final class EpubReportRenderer implements ReportRenderer {
 
-    static final String MIMETYPE = "application/epub+zip";
+    public static final String MIMETYPE = "application/epub+zip";
     private static final String FOLDER = "EPUB/";
     private static final List<ReportAssets.Face> FACES = List.of(ReportAssets.BODY, ReportAssets.HEADING,
         ReportAssets.WORDMARK);
@@ -48,7 +51,7 @@ final class EpubReportRenderer implements ReportRenderer {
 
     private final Clock clock;
 
-    EpubReportRenderer(Clock clock) {
+    public EpubReportRenderer(Clock clock) {
         this.clock = clock;
     }
 

@@ -1,5 +1,12 @@
 package com.haembina.projectreports.report;
 
+import com.haembina.projectreports.report.formats.CsvReportRenderer;
+import com.haembina.projectreports.report.formats.EpubReportRenderer;
+import com.haembina.projectreports.report.formats.HtmlReportRenderer;
+import com.haembina.projectreports.report.formats.JsonReportRenderer;
+import com.haembina.projectreports.report.formats.PdfReportRenderer;
+import com.haembina.projectreports.report.formats.SarifReportRenderer;
+
 import static org.assertj.core.api.Assertions.assertThat;
 import static org.assertj.core.api.Assertions.assertThatThrownBy;
 
