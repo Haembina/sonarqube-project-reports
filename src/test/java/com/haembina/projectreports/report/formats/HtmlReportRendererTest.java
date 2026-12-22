@@ -1,4 +1,6 @@
-package com.haembina.projectreports.report;
+package com.haembina.projectreports.report.formats;
+
+import com.haembina.projectreports.report.SampleReport;
 
 import static org.assertj.core.api.Assertions.assertThat;
 

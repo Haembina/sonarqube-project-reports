@@ -1,5 +1,12 @@
 package com.haembina.projectreports.report;
 
+import com.haembina.projectreports.report.formats.CsvReportRenderer;
+import com.haembina.projectreports.report.formats.EpubReportRenderer;
+import com.haembina.projectreports.report.formats.HtmlReportRenderer;
+import com.haembina.projectreports.report.formats.JsonReportRenderer;
+import com.haembina.projectreports.report.formats.PdfReportRenderer;
+import com.haembina.projectreports.report.formats.SarifReportRenderer;
+
 import com.haembina.projectreports.l10n.Message;
 import com.haembina.projectreports.report.markdown.CommentReportRenderer;
 import com.haembina.projectreports.report.markdown.MarkdownReportRenderer;

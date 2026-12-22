@@ -1,4 +1,7 @@
-package com.haembina.projectreports.report;
+package com.haembina.projectreports.report.formats;
+
+import com.haembina.projectreports.report.Report;
+import com.haembina.projectreports.report.ReportRenderer;
 
 import com.haembina.projectreports.report.document.ReportAssets;
 import com.haembina.projectreports.report.document.ReportXhtml;
@@ -12,7 +15,7 @@ import java.io.OutputStream;
 import java.io.UncheckedIOException;
 import java.util.List;
 
-final class PdfReportRenderer implements ReportRenderer {
+public final class PdfReportRenderer implements ReportRenderer {
 
     static final ReportXhtml.Embedding PRINT = new ReportXhtml.Embedding() {
         @Override
