@@ -1,0 +1,219 @@
+[
+  {
+    "ecosystem": "npm",
+    "package": "flru",
+    "alert": "unmaintained",
+    "verdict": "accept",
+    "category": "not-reached",
+    "condition": {
+      "kind": "npm-dev-only"
+    },
+    "repositories": [
+      "Haembina/haembina-project-reports"
+    ],
+    "reason": "A small finished cache under Babel, which Stryker instruments code with; only dev tooling installs it.",
+    "files": [
+      "package.json"
+    ],
+    "source": "Haembina/haembina-project-reports#72"
+  },
+  {
+    "ecosystem": "npm",
+    "package": "gensync",
+    "alert": "unmaintained",
+    "verdict": "accept",
+    "category": "not-reached",
+    "condition": {
+      "kind": "npm-dev-only"
+    },
+    "repositories": [
+      "Haembina/haembina-project-reports"
+    ],
+    "reason": "A small finished library under Babel, which Stryker instruments code with; only dev tooling installs it.",
+    "files": [
+      "package.json"
+    ],
+    "source": "Haembina/haembina-project-reports#72"
+  },
+  {
+    "ecosystem": "npm",
+    "package": "get-intrinsic",
+    "alert": "gptAnomaly",
+    "verdict": "accept",
+    "category": "not-reached",
+    "condition": {
+      "kind": "npm-dev-only"
+    },
+    "repositories": [
+      "Haembina/haembina-project-reports"
+    ],
+    "reason": "Looks up JavaScript built-ins by name for qs, under Stryker's typed-rest-client; its Function call compiles only its own literal expressions.",
+    "files": [
+      "index.js"
+    ],
+    "source": "Haembina/haembina-project-reports#72"
+  },
+  {
+    "ecosystem": "npm",
+    "package": "inherits",
+    "alert": "unmaintained",
+    "verdict": "accept",
+    "category": "not-reached",
+    "condition": {
+      "kind": "npm-dev-only"
+    },
+    "repositories": [
+      "Haembina/haembina-project-reports"
+    ],
+    "reason": "A small finished library under des.js, which Stryker's typed-rest-client loads; only dev tooling installs it.",
+    "files": [
+      "package.json"
+    ],
+    "source": "Haembina/haembina-project-reports#72"
+  },
+  {
+    "ecosystem": "npm",
+    "package": "lodash.groupby",
+    "alert": "unmaintained",
+    "verdict": "accept",
+    "category": "not-reached",
+    "condition": {
+      "kind": "npm-dev-only"
+    },
+    "repositories": [
+      "Haembina/haembina-project-reports"
+    ],
+    "reason": "A small finished library Stryker groups its config errors with; only dev tooling installs it.",
+    "files": [
+      "package.json"
+    ],
+    "source": "Haembina/haembina-project-reports#72"
+  },
+  {
+    "ecosystem": "npm",
+    "package": "minimalistic-assert",
+    "alert": "unmaintained",
+    "verdict": "accept",
+    "category": "not-reached",
+    "condition": {
+      "kind": "npm-dev-only"
+    },
+    "repositories": [
+      "Haembina/haembina-project-reports"
+    ],
+    "reason": "A small finished library under des.js, which Stryker's typed-rest-client loads; only dev tooling installs it.",
+    "files": [
+      "package.json"
+    ],
+    "source": "Haembina/haembina-project-reports#72"
+  },
+  {
+    "ecosystem": "npm",
+    "package": "progress",
+    "alert": "unmaintained",
+    "verdict": "accept",
+    "category": "not-reached",
+    "condition": {
+      "kind": "npm-dev-only"
+    },
+    "repositories": [
+      "Haembina/haembina-project-reports"
+    ],
+    "reason": "A small finished library that draws Stryker's progress bar; only dev tooling installs it.",
+    "files": [
+      "package.json"
+    ],
+    "source": "Haembina/haembina-project-reports#72"
+  },
+  {
+    "ecosystem": "npm",
+    "package": "require-from-string",
+    "alert": "unmaintained",
+    "verdict": "accept",
+    "category": "not-reached",
+    "condition": {
+      "kind": "npm-dev-only"
+    },
+    "repositories": [
+      "Haembina/haembina-project-reports"
+    ],
+    "reason": "A small finished library under ajv, which Stryker and ESLint check their configs with; only dev tooling installs it.",
+    "files": [
+      "package.json"
+    ],
+    "source": "Haembina/haembina-project-reports#72"
+  },
+  {
+    "ecosystem": "npm",
+    "package": "safer-buffer",
+    "alert": "unmaintained",
+    "verdict": "accept",
+    "category": "not-reached",
+    "condition": {
+      "kind": "npm-dev-only"
+    },
+    "repositories": [
+      "Haembina/haembina-project-reports"
+    ],
+    "reason": "A small finished library under iconv-lite, which Stryker's prompts load; only dev tooling installs it.",
+    "files": [
+      "package.json"
+    ],
+    "source": "Haembina/haembina-project-reports#72"
+  },
+  {
+    "ecosystem": "npm",
+    "package": "side-channel-weakmap",
+    "alert": "gptAnomaly",
+    "verdict": "accept",
+    "category": "not-reached",
+    "condition": {
+      "kind": "npm-dev-only"
+    },
+    "repositories": [
+      "Haembina/haembina-project-reports"
+    ],
+    "reason": "Wraps a WeakMap for qs, under Stryker's typed-rest-client; it opens no file, connection or process.",
+    "files": [
+      "index.js"
+    ],
+    "source": "Haembina/haembina-project-reports#72"
+  },
+  {
+    "ecosystem": "npm",
+    "package": "tunnel",
+    "alert": "unmaintained",
+    "verdict": "accept",
+    "category": "not-reached",
+    "condition": {
+      "kind": "npm-dev-only"
+    },
+    "repositories": [
+      "Haembina/haembina-project-reports"
+    ],
+    "reason": "A small finished library under Stryker's typed-rest-client; only dev tooling installs it.",
+    "files": [
+      "package.json"
+    ],
+    "source": "Haembina/haembina-project-reports#72"
+  },
+  {
+    "ecosystem": "npm",
+    "package": "underscore",
+    "alert": "gptAnomaly",
+    "verdict": "accept",
+    "category": "not-reached",
+    "condition": {
+      "kind": "npm-dev-only"
+    },
+    "repositories": [
+      "Haembina/haembina-project-reports"
+    ],
+    "reason": "Its template function compiles the template its caller passes; it is installed for Stryker's typed-rest-client alone.",
+    "files": [
+      "modules/template.js",
+      "cjs/template.js"
+    ],
+    "source": "Haembina/haembina-project-reports#72"
+  }
+]

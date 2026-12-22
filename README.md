@@ -87,6 +87,7 @@ flowchart TD
 | `./gradlew assemble` | Builds the plugin jar into build/libs |
 | `./gradlew check` | Compiles with Error Prone and javac lint as errors and runs the Java suite under its coverage floor |
 | `./gradlew pitest` | PIT mutation run over the Java suite; the report is in build/reports/pitest |
+| `npm run mutation` | Stryker mutation run over the Reports page script; the report is in reports/mutation |
 
 ## Layout
 

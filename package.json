@@ -8,6 +8,8 @@
     "@eslint/js": "^10.0.1",
     "@eslint/json": "^2.1.2",
     "@playwright/test": "^1.66.0",
+    "@stryker-mutator/core": "^10.2.0",
+    "@stryker-mutator/tap-runner": "^10.2.0",
     "eslint": "^10.17.0",
     "eslint-plugin-sonarjs": "^4.2.3",
     "eslint-plugin-yml": "^3.10.1",
@@ -25,7 +27,6 @@
     "test:coverage": "sh gradlew check && npm run test:page",
     "test:page": "node -e \"require('node:fs').mkdirSync('coverage', { recursive: true })\" && node --test --experimental-test-coverage --test-coverage-include=\"src/main/resources/static/**\" --test-coverage-lines=100 --test-coverage-branches=100 --test-coverage-functions=100 --test-reporter=spec --test-reporter-destination=stdout --test-reporter=lcov --test-reporter-destination=coverage/lcov.info src/test/js/",
     "build": "sh gradlew assemble",
-    "mutation": "sh gradlew pitest",
     "gate": "npm run test:coverage && npm run lint && npm run lint:md"
   },
   "overrides": {
@@ -34,6 +35,8 @@
     "re2js": "^2.9.1",
     "minimatch": "^11.0.5",
     "smol-toml": "^1.9.1",
+    "qs": "^6.17.2",
+    "glob": "^15.0.9",
     "plist": "^5.1.2"
   },
   "allowScripts": {
