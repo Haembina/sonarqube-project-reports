@@ -27,7 +27,6 @@
     "test:coverage": "sh gradlew check && npm run test:page",
     "test:page": "node -e \"require('node:fs').mkdirSync('coverage', { recursive: true })\" && node --test --experimental-test-coverage --test-coverage-include=\"src/main/resources/static/**\" --test-coverage-lines=100 --test-coverage-branches=100 --test-coverage-functions=100 --test-reporter=spec --test-reporter-destination=stdout --test-reporter=lcov --test-reporter-destination=coverage/lcov.info src/test/js/",
     "build": "sh gradlew assemble",
-    "mutation": "sh gradlew pitest",
     "gate": "npm run test:coverage && npm run lint && npm run lint:md"
   },
   "overrides": {
