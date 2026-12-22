@@ -33,7 +33,8 @@
     "katex": "^0.19.1",
     "re2js": "^2.9.1",
     "minimatch": "^11.0.5",
-    "smol-toml": "^1.9.1"
+    "smol-toml": "^1.9.1",
+    "plist": "^5.1.2"
   },
   "allowScripts": {
     "fsevents": false,
