@@ -36,7 +36,8 @@
     "minimatch": "^11.0.5",
     "smol-toml": "^1.9.1",
     "qs": "^6.17.2",
-    "glob": "^15.0.9"
+    "glob": "^15.0.9",
+    "plist": "^5.1.2"
   },
   "allowScripts": {
     "fsevents": false,
