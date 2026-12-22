@@ -9,9 +9,9 @@ import java.util.LinkedHashMap;
 import java.util.List;
 import java.util.Map;
 
-final class FileCollector {
+public final class FileCollector {
 
-    static final String OPEN_ISSUES = "violations";
+    public static final String OPEN_ISSUES = "violations";
     static final List<String> METRICS = List.of(
         "ncloc", "coverage", "lines_to_cover", "uncovered_lines", "uncovered_conditions",
         "duplicated_lines", "duplicated_lines_density", OPEN_ISSUES);

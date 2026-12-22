@@ -1,4 +1,7 @@
-package com.haembina.projectreports.report;
+package com.haembina.projectreports.report.formats;
+
+import com.haembina.projectreports.report.Report;
+import com.haembina.projectreports.report.ReportRenderer;
 
 import java.io.ByteArrayOutputStream;
 import java.io.IOException;
@@ -9,7 +12,7 @@ import java.util.List;
 import java.util.zip.ZipEntry;
 import java.util.zip.ZipOutputStream;
 
-final class CsvReportRenderer implements ReportRenderer {
+public final class CsvReportRenderer implements ReportRenderer {
 
     private static final String FORMULA_STARTS = "=+-@\t\r";
 

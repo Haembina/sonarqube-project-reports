@@ -1,5 +1,7 @@
 package com.haembina.projectreports.report;
 
+import com.haembina.projectreports.report.formats.HtmlReportRenderer;
+
 import static org.assertj.core.api.Assertions.assertThat;
 import static org.assertj.core.api.Assertions.assertThatThrownBy;
 

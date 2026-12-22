@@ -1,4 +1,9 @@
-package com.haembina.projectreports.report;
+package com.haembina.projectreports.report.formats;
+
+import com.haembina.projectreports.report.FileCollector;
+import com.haembina.projectreports.report.Report;
+import com.haembina.projectreports.report.ReportSection;
+import com.haembina.projectreports.report.ReportTarget;
 
 import com.haembina.projectreports.l10n.Message;
 import java.util.ArrayList;

@@ -1,4 +1,7 @@
-package com.haembina.projectreports.report;
+package com.haembina.projectreports.report.formats;
+
+import com.haembina.projectreports.report.Report;
+import com.haembina.projectreports.report.ReportRenderer;
 
 import com.haembina.projectreports.report.document.ReportAssets;
 import com.haembina.projectreports.report.document.ReportXhtml;
@@ -7,7 +10,7 @@ import java.nio.charset.StandardCharsets;
 import java.util.Base64;
 import java.util.List;
 
-final class HtmlReportRenderer implements ReportRenderer {
+public final class HtmlReportRenderer implements ReportRenderer {
 
     static final ReportXhtml.Embedding INLINE = new ReportXhtml.Embedding() {
         @Override

@@ -1,4 +1,7 @@
-package com.haembina.projectreports.report;
+package com.haembina.projectreports.report.formats;
+
+import com.haembina.projectreports.report.Report;
+import com.haembina.projectreports.report.ReportRenderer;
 
 import com.google.gson.Gson;
 import com.google.gson.GsonBuilder;
@@ -8,7 +11,7 @@ import java.nio.charset.StandardCharsets;
 import java.util.Set;
 import java.util.TreeSet;
 
-final class SarifReportRenderer implements ReportRenderer {
+public final class SarifReportRenderer implements ReportRenderer {
 
     private static final Gson GSON = new GsonBuilder().setPrettyPrinting().create();
     private static final Set<String> ERRORS = Set.of("BLOCKER", "CRITICAL");
