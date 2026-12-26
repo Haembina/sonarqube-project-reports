@@ -62,6 +62,11 @@ public final class ProjectReportsWebService implements WebService {
             .setSince("0.4")
             .setPossibleValues(GitProvider.flavors())
             .setDefaultValue(GitProvider.AUTO);
+        controller.createAction(PlatformsAction.PLATFORMS)
+            .setDescription(Message.API_PLATFORMS.text())
+            .setSince("0.4.5")
+            .setInternal(true)
+            .setHandler(new PlatformsAction());
         controller.done();
     }
 }

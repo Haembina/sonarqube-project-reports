@@ -35,6 +35,7 @@ public enum Message {
     API_FLAVOR("api.flavor"),
     API_UNKNOWN_LAYOUT("api.unknown_layout"),
     API_UNKNOWN_FLAVOR("api.unknown_flavor"),
+    API_PLATFORMS("api.platforms"),
 
     SETTINGS_BRANCH_URL("settings.branch_url.name"),
     SETTINGS_BRANCH_URL_DESCRIPTION("settings.branch_url.description"),

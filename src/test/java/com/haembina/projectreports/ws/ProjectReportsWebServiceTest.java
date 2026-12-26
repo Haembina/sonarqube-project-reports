@@ -34,7 +34,7 @@ class ProjectReportsWebServiceTest {
         assertThat(action.param("layout").possibleValues()).containsExactly("document", "comment", "line");
         assertThat(action.param("flavor").defaultValue()).isEqualTo("auto");
         assertThat(action.param("flavor").possibleValues())
-            .containsExactly("auto", "github", "gitlab", "bitbucket", "azure", "gitea");
+            .containsExactly("auto", "github", "gitlab", "bitbucket", "gitea", "azure");
         assertThat(action.param("layout").description()).startsWith("Shape of a Markdown report");
         assertThat(action.param("flavor").description()).startsWith("Git platform a comment is shaped for");
     }
@@ -58,6 +58,21 @@ class ProjectReportsWebServiceTest {
         assertThat(action.param("sections").description()).isEqualTo("Comma-separated sections the report holds; "
             + "every section when unset. coverage lists each uncovered and partly covered line, and duplications each "
             + "duplicated block, and both need See Source Code permission");
+    }
+
+    @Test
+    void definesThePlatformsActionForItsOwnPageAlone() {
+        WebService.Context context = new WebService.Context();
+        new ProjectReportsWebService(mock(Server.class)).define(context);
+        WebService.Action action = context.controller("api/project_reports").action("platforms");
+
+        assertThat(action.isPost()).isFalse();
+        assertThat(action.isInternal()).isTrue();
+        assertThat(action.since()).isEqualTo("0.4.5");
+        assertThat(action.params()).isEmpty();
+        assertThat(action.handler()).isInstanceOf(PlatformsAction.class);
+        assertThat(action.description())
+            .isEqualTo("Git platforms a comment can be shaped for, as flavor of download takes them");
     }
 
     @Test
