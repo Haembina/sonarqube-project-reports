@@ -9,6 +9,7 @@ const intl = { formatMessage: ({ id }, values) => `${id.replace('haembinaproject
 
 const BRANCHES = { branches: [{ name: 'main', isMain: true }, { name: 'feature/<x>', isMain: false }] };
 const PULL_REQUESTS = { pullRequests: [{ key: '7', title: 'Add reports', branch: 'feature/x' }, { key: '8', branch: 'fix' }] };
+const PLATFORMS = { platforms: ['auto', 'github', 'gitlab', 'bitbucket', 'gitea', 'azure'] };
 
 function element() {
   const listeners = {};
@@ -77,6 +78,7 @@ async function open(branchLike, routes = {}) {
   serve({
     '/api/project_branches/list': answer(BRANCHES),
     '/api/project_pull_requests/list': answer(PULL_REQUESTS),
+    '/api/project_reports/platforms': answer(PLATFORMS),
     ...routes,
   });
   const el = element();
@@ -333,6 +335,12 @@ describe('copying from the Reports page', () => {
     assert.deepEqual([...el.innerHTML.matchAll(/value="(copy-[a-z]+)"/gu)].map((found) => found[1]),
       ['copy-comment', 'copy-line', 'copy-link']);
     assert.match(el.innerHTML, /<textarea class="haembina-reports__copy-box" readonly hidden aria-label="page\.copy_text\{\}">/u);
+  });
+
+  test('offers no platform the server did not name', async () => {
+    const { el } = await open(undefined, { '/api/project_reports/platforms': answer(null, { ok: false }) });
+
+    assert.match(el.innerHTML, /<select name="platform"[^>]*><\/select>/u);
   });
 
   test('copies a comment shaped for the chosen platform while it is still being fetched', async () => {

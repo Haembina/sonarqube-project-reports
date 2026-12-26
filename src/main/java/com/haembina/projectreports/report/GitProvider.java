@@ -18,11 +18,11 @@ public enum GitProvider {
         "{repository}/pull-requests/{pullRequest}", "{repository}/src/{revision}/{path}#lines-{line}"), false),
     BITBUCKET_SERVER(GitProvider.BITBUCKET, GitProvider.BITBUCKET, new Patterns("{repository}/browse?at=refs%2Fheads%2F{branch}",
         "{repository}/pull-requests/{pullRequest}", "{repository}/browse/{path}?at={revision}#{line}"), false),
+    GITEA("gitea", "gitea", new Patterns("{repository}/src/branch/{branch}", "{repository}/pulls/{pullRequest}",
+        "{repository}/src/commit/{revision}/{path}#L{line}"), true),
     AZURE_DEVOPS("azure", "dev.azure.com", new Patterns("{repository}?version=GB{branch}",
         "{repository}/pullrequest/{pullRequest}", "{repository}?path=/{path}&version=GC{revision}&line={line}"),
-        false),
-    GITEA("gitea", "gitea", new Patterns("{repository}/src/branch/{branch}", "{repository}/pulls/{pullRequest}",
-        "{repository}/src/commit/{revision}/{path}#L{line}"), true);
+        false);
 
     public static final String AUTO = "auto";
 

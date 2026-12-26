@@ -61,7 +61,7 @@ class GitProviderTest {
 
     @Test
     void namesOneFlavorPerPlatformAfterAuto() {
-        assertThat(GitProvider.flavors()).containsExactly("auto", "github", "gitlab", "bitbucket", "azure", "gitea");
+        assertThat(GitProvider.flavors()).containsExactly("auto", "github", "gitlab", "bitbucket", "gitea", "azure");
         assertThat(GitProvider.ofFlavor("auto")).isEmpty();
         assertThat(GitProvider.ofFlavor("bitbucket")).contains(GitProvider.BITBUCKET_CLOUD);
         assertThat(GitProvider.ofFlavor("gitea")).contains(GitProvider.GITEA);

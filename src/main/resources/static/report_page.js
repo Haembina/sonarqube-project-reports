@@ -2,7 +2,6 @@ const PLUGIN = 'haembinaprojectreports';
 const BLOCK = 'haembina-reports';
 const FORMATS = ['json', 'markdown', 'html', 'pdf', 'epub', 'csv', 'sarif'];
 const SECTIONS = ['gate', 'measures', 'issues', 'hotspots', 'files', 'coverage', 'duplications'];
-const PLATFORMS = ['auto', 'github', 'gitlab', 'bitbucket', 'gitea', 'azure'];
 const COPIES = { 'copy-comment': 'comment', 'copy-line': 'line', 'copy-link': 'link' };
 const COPY_ICONS = { comment: 'comment', line: 'gate', link: 'link' };
 const FILE_NAME = /filename="([^"]+)"/u;
@@ -125,11 +124,11 @@ function form(state, text) {
     + `<button type="submit" name="as" value="together" class="${BLOCK}__button">${togetherLabel(1, text)}</button>`
     + `<button type="submit" name="as" value="each" class="${BLOCK}__button ${BLOCK}__button--secondary" hidden>`
     + `${icon('download', 'button')}${escape(text('page.download_each'))}</button>`
-    + `<p class="${BLOCK}__status" role="status" aria-live="polite"></p></div>${copyFields(text)}</form>`;
+    + `<p class="${BLOCK}__status" role="status" aria-live="polite"></p></div>${copyFields(state.platforms, text)}</form>`;
 }
 
-function copyFields(text) {
-  const platforms = PLATFORMS.map((platform) => {
+function copyFields(offered, text) {
+  const platforms = offered.map((platform) => {
     const name = escape(text(`page.platform.${platform}`));
     return `<option value="${platform}">${name}</option>`;
   }).join('');
@@ -316,8 +315,10 @@ function startReportPage({ el, baseUrl, component, branchLike, intl }) {
   const loaded = Promise.all([
     getJson(baseUrl, 'api/project_branches/list', { project: component.key }),
     getJson(baseUrl, 'api/project_pull_requests/list', { project: component.key }),
-  ]).then(([branches, pullRequests]) => {
+    getJson(baseUrl, 'api/project_reports/platforms', {}),
+  ]).then(([branches, pullRequests, answered]) => {
     state.scopes = scopesFrom(branches, pullRequests, text);
+    state.platforms = answered?.platforms ?? [];
     render(el, state, text);
   });
   const stop = () => {
